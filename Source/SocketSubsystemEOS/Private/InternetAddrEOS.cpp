@@ -105,7 +105,7 @@ void FInternetAddrEOS::SetPort(int32 InPort)
 
 int32 FInternetAddrEOS::GetPort() const
 {
-	UE_LOGF(LogSocketSubsystemEOS, Warning, "Calls to FInternetAddrEOS::GetPort are not valid");
+	UE_LOGF(LogSocketSubsystemEOS, Verbose, "Calls to FInternetAddrEOS::GetPort are not valid");
 
 	return -1;
 }
